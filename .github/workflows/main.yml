@@ -3,7 +3,7 @@ on: [push]
 
 # Environment variables available to all jobs and steps in this workflow
 env:
-  REGISTRY_NAME: {oasacrb07d32a}
+  REGISTRY_NAME: oasacrb07d32a
   CLUSTER_NAME: oas-aks-cluster
   CLUSTER_RESOURCE_GROUP: oas-msvcs-rg
   SECRET: github-secret
